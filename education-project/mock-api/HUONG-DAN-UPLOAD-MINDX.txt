@@ -1,0 +1,61 @@
+================================================================================
+  EDUPRESS — HƯỚNG DẪN UPLOAD MOCK API LÊN MINDX (education_api)
+================================================================================
+
+1. FILE DÙNG ĐỂ PASTE
+   - mock-api/education_api.json   (hoặc education_api.txt — cùng nội dung)
+     ← copy TOÀN BỘ nội dung file này
+
+2. TRÊN MINDX
+   - Chọn resource: education_api  (/api/resources/education_api)
+   - Bấm "Tạo dữ liệu - education_api" (hoặc Thêm dữ liệu)
+   - Trong ô JSON, dán nguyên nội dung education_api.json
+   - Bấm Save
+
+3. CẤU TRÚC JSON (chuẩn API thật)
+
+   {
+     "success": true,
+     "message": "...",
+     "timestamp": "...",
+     "data": { ... dữ liệu chính ... },
+     "auth": { ... ví dụ login/register ... },
+     "endpoints": [ ... danh sách route mô phỏng ... ]
+   }
+
+   - data.categories      → danh mục
+   - data.courses         → khóa học (+ curriculum từng khóa)
+   - data.students        → học viên (không có password trong list)
+   - data.enrollments     → đăng ký khóa (pending | approved | rejected)
+   - data.articles, courseFaqs, courseReviews, stats, feedbacks
+
+4. TÀI KHOẢN DEMO (trong auth.*.loginExample)
+
+   Admin:
+     email: admin@edupress.com
+     password: admin123
+
+   Học viên:
+     email: learner01@edupress.com
+     password: student123
+
+5. KHI NỐI REACT SAU NÀY
+
+   Thay localStorage trong utils/*Store.js bằng fetch, ví dụ:
+
+   const API = 'https://YOUR_MINDX_HOST/api/resources/education_api'
+   const res = await fetch(API)
+   const json = await res.json()
+   const courses = json.data.courses
+
+   Hoặc tách endpoint nếu MindX hỗ trợ query:
+   GET .../education_api?path=courses
+
+6. LƯU Ý
+
+   - File mock có đủ 18 khóa học; curriculum chi tiết ở khóa 1–2, các khóa còn lại
+     curriculum: null (frontend có thể dùng mặc định hoặc admin bổ sung trên mock).
+   - imageUrl dùng path /public (featuredcourses_img01.jpg, ...)
+   - curriculum null = frontend tự sinh từ mô tả (như hiện tại) hoặc bổ sung sau trên mock.
+
+================================================================================

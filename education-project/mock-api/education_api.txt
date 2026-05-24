@@ -1,0 +1,670 @@
+{
+  "success": true,
+  "message": "EduPress education API — mock dataset v1",
+  "timestamp": "2025-05-20T08:00:00.000Z",
+  "data": {
+    "media": {
+      "categoryIcons": {
+        "cate_ic01": "/cate_ic01.png",
+        "cate_ic02": "/cate_ic02.png",
+        "cate_ic03": "/cate_ic03.png",
+        "cate_ic04": "/cate_ic04.png",
+        "cate_ic05": "/cate_ic05.png",
+        "cate_ic06": "/cate_ic06.png",
+        "cate_ic07": "/cate_ic07.png",
+        "cate_ic08": "/cate_ic08.png",
+        "cate_ic09": "/cate_ic09.png",
+        "cate_ic10": "/cate_ic10.png"
+      },
+      "courseImages": {
+        "featuredcourses_img01": "/featuredcourses_img01.jpg",
+        "featuredcourses_img02": "/featuredcourses_img02.jpg",
+        "featuredcourses_img03": "/featuredcourses_img03.jpg",
+        "featuredcourses_img04": "/featuredcourses_img04.jpg",
+        "featuredcourses_img05": "/featuredcourses_img05.jpg",
+        "featuredcourses_img06": "/featuredcourses_img06.jpg"
+      }
+    },
+    "categories": [
+      { "id": 1, "name": "Photography", "slug": "photography", "iconKey": "cate_ic01", "courseCount": 12 },
+      { "id": 2, "name": "Design", "slug": "design", "iconKey": "cate_ic02", "courseCount": 15 },
+      { "id": 3, "name": "Development", "slug": "development", "iconKey": "cate_ic03", "courseCount": 18 },
+      { "id": 4, "name": "Business", "slug": "business", "iconKey": "cate_ic04", "courseCount": 10 },
+      { "id": 5, "name": "Art", "slug": "art", "iconKey": "cate_ic05", "courseCount": 9 },
+      { "id": 6, "name": "Music", "slug": "music", "iconKey": "cate_ic06", "courseCount": 8 },
+      { "id": 7, "name": "Marketing", "slug": "marketing", "iconKey": "cate_ic07", "courseCount": 7 },
+      { "id": 8, "name": "Language", "slug": "language", "iconKey": "cate_ic08", "courseCount": 6 },
+      { "id": 9, "name": "Health", "slug": "health", "iconKey": "cate_ic09", "courseCount": 5 },
+      { "id": 10, "name": "Technology", "slug": "technology", "iconKey": "cate_ic10", "courseCount": 4 }
+    ],
+    "courses": [
+      {
+        "id": 1,
+        "categoryId": 1,
+        "imageKey": "featuredcourses_img01",
+        "imageUrl": "/featuredcourses_img01.jpg",
+        "title": "Create An LMS Website With LearnPress",
+        "author": "Admin",
+        "instructor": "Admin",
+        "duration": "2 Weeks",
+        "studentCount": 156,
+        "originalPrice": "$29.0",
+        "currentPrice": "Free",
+        "isFeatured": true,
+        "filterCategories": ["shop", "academy"],
+        "level": "beginner",
+        "levelLabel": "Beginner",
+        "reviewStars": 5,
+        "lessonCount": 10,
+        "quizCount": 3,
+        "description": "Khóa học hướng dẫn xây dựng website LMS bằng LearnPress trên WordPress.",
+        "objectives": "Cài đặt plugin, tạo khóa học, quiz và quản lý học viên.",
+        "curriculum": {
+          "intro": "LearnPress is a comprehensive WordPress LMS Plugin for WordPress.",
+          "modules": [
+            {
+              "id": 1,
+              "title": "Lessons With Video Content",
+              "lessonCount": 2,
+              "duration": "45 Mins",
+              "lessons": [
+                {
+                  "id": 1,
+                  "title": "Giới thiệu khóa học",
+                  "duration": "12:30",
+                  "videoUrl": "https://www.youtube.com/embed/ScMzIvxBSi4",
+                  "hasPreview": true,
+                  "isLocked": false,
+                  "isActive": true
+                },
+                {
+                  "id": 2,
+                  "title": "Cài đặt LearnPress",
+                  "duration": "10:05",
+                  "videoUrl": "https://www.youtube.com/embed/ScMzIvxBSi4",
+                  "hasPreview": true,
+                  "isLocked": false
+                }
+              ]
+            },
+            {
+              "id": 2,
+              "title": "Basic Lessons",
+              "lessonCount": 1,
+              "duration": "30 Mins",
+              "lessons": [
+                {
+                  "id": 1,
+                  "title": "Tạo khóa học đầu tiên",
+                  "duration": "09:20",
+                  "videoUrl": "https://www.youtube.com/embed/ScMzIvxBSi4",
+                  "hasPreview": false,
+                  "isLocked": true
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": 2,
+        "categoryId": 2,
+        "imageKey": "featuredcourses_img02",
+        "imageUrl": "/featuredcourses_img02.jpg",
+        "title": "How To Teach An Online Course Amazingly Well",
+        "author": "Admin",
+        "instructor": "Admin",
+        "duration": "2 Weeks",
+        "studentCount": 48,
+        "originalPrice": "$49.0",
+        "currentPrice": "$35.0",
+        "isFeatured": true,
+        "filterCategories": ["office", "educate"],
+        "level": "intermediate",
+        "levelLabel": "Intermidiate",
+        "reviewStars": 4,
+        "lessonCount": 5,
+        "quizCount": 3,
+        "description": "Kỹ năng thiết kế và truyền đạt khóa học trực tuyến hiệu quả.",
+        "objectives": "Xây dựng outline, quay video bài giảng, tương tác học viên.",
+        "curriculum": {
+          "intro": "Nội dung dành cho giảng viên muốn dạy online chuyên nghiệp.",
+          "modules": [
+            {
+              "id": 1,
+              "title": "Chương 1 — Chuẩn bị",
+              "lessonCount": 1,
+              "duration": "20 Mins",
+              "lessons": [
+                {
+                  "id": 1,
+                  "title": "Xác định đối tượng học viên",
+                  "duration": "15:00",
+                  "videoUrl": "https://www.youtube.com/embed/ScMzIvxBSi4",
+                  "hasPreview": true,
+                  "isLocked": false
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": 3,
+        "categoryId": 3,
+        "imageKey": "featuredcourses_img03",
+        "imageUrl": "/featuredcourses_img03.jpg",
+        "title": "Machine Learning A-Z: Hands-On Python & Data Science",
+        "author": "Admin",
+        "instructor": "Admin",
+        "duration": "2 Weeks",
+        "studentCount": 210,
+        "originalPrice": null,
+        "currentPrice": "$59.0",
+        "isFeatured": true,
+        "filterCategories": ["academy", "university"],
+        "level": "expert",
+        "levelLabel": "Expert",
+        "reviewStars": 5,
+        "lessonCount": 20,
+        "quizCount": 3,
+        "description": "Machine learning thực hành với Python.",
+        "objectives": "Hiểu pipeline ML cơ bản và triển khai mô hình đơn giản.",
+        "curriculum": null
+      },
+      {
+        "id": 4,
+        "categoryId": 4,
+        "imageKey": "featuredcourses_img04",
+        "imageUrl": "/featuredcourses_img04.jpg",
+        "title": "The Complete Digital Marketing Course",
+        "author": "Admin",
+        "instructor": "Admin",
+        "duration": "2 Weeks",
+        "studentCount": 92,
+        "originalPrice": "$39.0",
+        "currentPrice": "Free",
+        "isFeatured": true,
+        "filterCategories": ["commercial", "shop"],
+        "level": "beginner",
+        "reviewStars": 4,
+        "lessonCount": 20,
+        "quizCount": 3,
+        "description": "Digital marketing từ cơ bản đến chiến dịch thực tế.",
+        "objectives": "SEO, quảng cáo, email marketing.",
+        "curriculum": null
+      },
+      {
+        "id": 5,
+        "categoryId": 5,
+        "imageKey": "featuredcourses_img05",
+        "imageUrl": "/featuredcourses_img05.jpg",
+        "title": "Illustration for Beginners: Sketch & Color",
+        "author": "Admin",
+        "instructor": "Admin",
+        "duration": "2 Weeks",
+        "studentCount": 64,
+        "originalPrice": "$24.0",
+        "currentPrice": "$12.0",
+        "isFeatured": true,
+        "filterCategories": ["studio", "educate"],
+        "level": "beginner",
+        "reviewStars": 3,
+        "lessonCount": 20,
+        "quizCount": 3,
+        "curriculum": null
+      },
+      {
+        "id": 6,
+        "categoryId": 6,
+        "imageKey": "featuredcourses_img06",
+        "imageUrl": "/featuredcourses_img06.jpg",
+        "title": "Introduction to Music Production in 30 Days",
+        "author": "Admin",
+        "instructor": "Admin",
+        "duration": "1 Month",
+        "studentCount": 331,
+        "originalPrice": "$99.0",
+        "currentPrice": "Free",
+        "isFeatured": true,
+        "filterCategories": ["shop", "academy"],
+        "level": "intermediate",
+        "reviewStars": 4,
+        "lessonCount": 20,
+        "quizCount": 3,
+        "curriculum": null
+      },
+      {
+        "id": 7,
+        "categoryId": 1,
+        "imageKey": "featuredcourses_img01",
+        "imageUrl": "/featuredcourses_img01.jpg",
+        "title": "Portrait Photography Masterclass",
+        "author": "Admin",
+        "instructor": "Admin",
+        "duration": "2 Weeks",
+        "studentCount": 89,
+        "originalPrice": "$29.0",
+        "currentPrice": "Free",
+        "isFeatured": false,
+        "filterCategories": ["commercial", "shop"],
+        "level": "beginner",
+        "reviewStars": 5,
+        "lessonCount": 20,
+        "quizCount": 3,
+        "curriculum": null
+      },
+      {
+        "id": 8,
+        "categoryId": 2,
+        "imageKey": "featuredcourses_img02",
+        "imageUrl": "/featuredcourses_img02.jpg",
+        "title": "UI/UX Design Fundamentals",
+        "author": "Admin",
+        "instructor": "Admin",
+        "duration": "4 Weeks",
+        "studentCount": 120,
+        "originalPrice": "$49.0",
+        "currentPrice": "$29.0",
+        "isFeatured": false,
+        "filterCategories": ["office", "educate"],
+        "level": "intermediate",
+        "reviewStars": 4,
+        "lessonCount": 20,
+        "quizCount": 3,
+        "curriculum": null
+      },
+      {
+        "id": 9,
+        "categoryId": 3,
+        "imageKey": "featuredcourses_img03",
+        "imageUrl": "/featuredcourses_img03.jpg",
+        "title": "React & Node Full Stack Bootcamp",
+        "author": "Admin",
+        "instructor": "Admin",
+        "duration": "10 Weeks",
+        "studentCount": 245,
+        "originalPrice": "$79.0",
+        "currentPrice": "$49.0",
+        "isFeatured": false,
+        "filterCategories": ["academy", "university"],
+        "level": "expert",
+        "reviewStars": 5,
+        "lessonCount": 20,
+        "quizCount": 3,
+        "curriculum": null
+      },
+      {
+        "id": 10,
+        "categoryId": 4,
+        "imageKey": "featuredcourses_img04",
+        "imageUrl": "/featuredcourses_img04.jpg",
+        "title": "Social Media Marketing Strategy",
+        "author": "Admin",
+        "instructor": "Admin",
+        "duration": "3 Weeks",
+        "studentCount": 178,
+        "originalPrice": "$39.0",
+        "currentPrice": "Free",
+        "isFeatured": false,
+        "filterCategories": ["commercial", "studio"],
+        "level": "beginner",
+        "reviewStars": 3,
+        "lessonCount": 20,
+        "quizCount": 3,
+        "curriculum": null
+      },
+      {
+        "id": 11,
+        "categoryId": 5,
+        "imageKey": "featuredcourses_img05",
+        "imageUrl": "/featuredcourses_img05.jpg",
+        "title": "Watercolor Painting for Beginners",
+        "author": "Admin",
+        "instructor": "Admin",
+        "duration": "5 Weeks",
+        "studentCount": 56,
+        "originalPrice": "$24.0",
+        "currentPrice": "$15.0",
+        "isFeatured": false,
+        "filterCategories": ["single-family", "shop"],
+        "level": "beginner",
+        "reviewStars": 4,
+        "lessonCount": 20,
+        "quizCount": 3,
+        "curriculum": null
+      },
+      {
+        "id": 12,
+        "categoryId": 6,
+        "imageKey": "featuredcourses_img06",
+        "imageUrl": "/featuredcourses_img06.jpg",
+        "title": "Guitar Basics in 21 Days",
+        "author": "Admin",
+        "instructor": "Admin",
+        "duration": "3 Weeks",
+        "studentCount": 203,
+        "originalPrice": null,
+        "currentPrice": "Free",
+        "isFeatured": false,
+        "filterCategories": ["educate", "academy"],
+        "level": "beginner",
+        "reviewStars": 5,
+        "lessonCount": 20,
+        "quizCount": 3,
+        "curriculum": null
+      },
+      {
+        "id": 13,
+        "categoryId": 7,
+        "imageKey": "featuredcourses_img01",
+        "imageUrl": "/featuredcourses_img01.jpg",
+        "title": "Email Marketing That Converts",
+        "author": "Admin",
+        "instructor": "Admin",
+        "duration": "2 Weeks",
+        "studentCount": 134,
+        "originalPrice": "$19.0",
+        "currentPrice": "Free",
+        "isFeatured": false,
+        "filterCategories": ["office", "commercial"],
+        "level": "intermediate",
+        "reviewStars": 4,
+        "lessonCount": 20,
+        "quizCount": 3,
+        "curriculum": null
+      },
+      {
+        "id": 14,
+        "categoryId": 8,
+        "imageKey": "featuredcourses_img02",
+        "imageUrl": "/featuredcourses_img02.jpg",
+        "title": "Spanish Conversation A1–A2",
+        "author": "Admin",
+        "instructor": "Admin",
+        "duration": "8 Weeks",
+        "studentCount": 67,
+        "originalPrice": "$35.0",
+        "currentPrice": "$25.0",
+        "isFeatured": false,
+        "filterCategories": ["university", "educate"],
+        "level": "beginner",
+        "reviewStars": 3,
+        "lessonCount": 20,
+        "quizCount": 3,
+        "curriculum": null
+      },
+      {
+        "id": 15,
+        "categoryId": 9,
+        "imageKey": "featuredcourses_img03",
+        "imageUrl": "/featuredcourses_img03.jpg",
+        "title": "Mindfulness & Stress Management",
+        "author": "Admin",
+        "instructor": "Admin",
+        "duration": "1 Week",
+        "studentCount": 412,
+        "originalPrice": "$15.0",
+        "currentPrice": "Free",
+        "isFeatured": false,
+        "filterCategories": ["studio", "shop"],
+        "level": "all",
+        "reviewStars": 5,
+        "lessonCount": 20,
+        "quizCount": 3,
+        "curriculum": null
+      },
+      {
+        "id": 16,
+        "categoryId": 10,
+        "imageKey": "featuredcourses_img04",
+        "imageUrl": "/featuredcourses_img04.jpg",
+        "title": "Cloud Computing with AWS",
+        "author": "Admin",
+        "instructor": "Admin",
+        "duration": "12 Weeks",
+        "studentCount": 198,
+        "originalPrice": "$99.0",
+        "currentPrice": "$69.0",
+        "isFeatured": false,
+        "filterCategories": ["academy", "university"],
+        "level": "expert",
+        "reviewStars": 4,
+        "lessonCount": 20,
+        "quizCount": 3,
+        "curriculum": null
+      },
+      {
+        "id": 17,
+        "categoryId": 1,
+        "imageKey": "featuredcourses_img05",
+        "imageUrl": "/featuredcourses_img05.jpg",
+        "title": "Lightroom Editing Workflow",
+        "author": "Admin",
+        "instructor": "Admin",
+        "duration": "2 Weeks",
+        "studentCount": 95,
+        "originalPrice": "$29.0",
+        "currentPrice": "$19.0",
+        "isFeatured": false,
+        "filterCategories": ["commercial", "office"],
+        "level": "intermediate",
+        "reviewStars": 4,
+        "lessonCount": 20,
+        "quizCount": 3,
+        "curriculum": null
+      },
+      {
+        "id": 18,
+        "categoryId": 3,
+        "imageKey": "featuredcourses_img06",
+        "imageUrl": "/featuredcourses_img06.jpg",
+        "title": "Python Data Analysis with Pandas",
+        "author": "Admin",
+        "instructor": "Admin",
+        "duration": "6 Weeks",
+        "studentCount": 287,
+        "originalPrice": "$59.0",
+        "currentPrice": "Free",
+        "isFeatured": false,
+        "filterCategories": ["educate", "academy"],
+        "level": "intermediate",
+        "reviewStars": 5,
+        "lessonCount": 20,
+        "quizCount": 3,
+        "curriculum": null
+      }
+    ],
+    "students": [
+      {
+        "id": 1,
+        "username": "learner01",
+        "email": "learner01@edupress.com",
+        "fullName": "Nguyen Van An",
+        "status": "approved",
+        "createdAt": "2024-10-01"
+      },
+      {
+        "id": 2,
+        "username": "learner02",
+        "email": "learner02@edupress.com",
+        "fullName": "Tran Thi Binh",
+        "status": "approved",
+        "createdAt": "2024-11-12"
+      },
+      {
+        "id": 3,
+        "username": "newstudent",
+        "email": "newstudent@mail.com",
+        "fullName": "Le Van Cuong",
+        "status": "pending",
+        "createdAt": "2025-01-08"
+      }
+    ],
+    "enrollments": [
+      {
+        "studentId": 1,
+        "courseId": 1,
+        "status": "approved",
+        "requestedAt": "2024-10-05",
+        "enrolledAt": "2024-10-05"
+      },
+      {
+        "studentId": 1,
+        "courseId": 2,
+        "status": "approved",
+        "requestedAt": "2024-11-01",
+        "enrolledAt": "2024-11-01"
+      },
+      {
+        "studentId": 2,
+        "courseId": 3,
+        "status": "approved",
+        "requestedAt": "2024-12-10",
+        "enrolledAt": "2024-12-10"
+      },
+      {
+        "studentId": 1,
+        "courseId": 3,
+        "status": "pending",
+        "requestedAt": "2025-03-15",
+        "enrolledAt": null
+      }
+    ],
+    "articles": [
+      {
+        "id": 1,
+        "imageKey": "latestarticles_img01",
+        "title": "Best LearnPress WordPress Theme Collection For 2023",
+        "date": "Jan 24, 2023",
+        "excerpt": "Looking for an amazing & well-functional LearnPress WordPress Theme?…"
+      },
+      {
+        "id": 2,
+        "imageKey": "latestarticles_img02",
+        "title": "Best LearnPress WordPress Theme Collection For 2023",
+        "date": "Jan 24, 2023",
+        "excerpt": "Looking for an amazing & well-functional LearnPress WordPress Theme?…"
+      }
+    ],
+    "courseFaqs": [
+      {
+        "id": 1,
+        "question": "What Does Royalty Free Mean?",
+        "answer": "Royalty free means you pay once for a license and can use the item without paying ongoing royalties."
+      },
+      {
+        "id": 2,
+        "question": "Làm sao để đăng ký khóa học?",
+        "answer": "Đăng nhập, vào trang chi tiết khóa học và bấm Đăng ký khóa học. Admin sẽ duyệt trước khi vào học."
+      }
+    ],
+    "courseReviewsSummary": {
+      "average": 4.0,
+      "totalRatings": "146,951",
+      "breakdown": [
+        { "stars": 5, "percent": 90 },
+        { "stars": 4, "percent": 5 },
+        { "stars": 3, "percent": 2 },
+        { "stars": 2, "percent": 2 },
+        { "stars": 1, "percent": 1 }
+      ]
+    },
+    "courseReviews": [
+      {
+        "id": 1,
+        "name": "Laura Hipster",
+        "initials": "LH",
+        "date": "October 03, 2022",
+        "content": "Khóa học rất hữu ích, nội dung dễ hiểu."
+      },
+      {
+        "id": 2,
+        "name": "John Smith",
+        "initials": "JS",
+        "date": "September 18, 2022",
+        "content": "Giảng viên hỗ trợ nhiệt tình."
+      }
+    ],
+    "stats": [
+      { "id": 1, "value": "25K+", "label": "Active Students" },
+      { "id": 2, "value": "899", "label": "Total Courses" },
+      { "id": 3, "value": "158", "label": "Instructor" },
+      { "id": 4, "value": "100%", "label": "Satisfaction Rate" }
+    ],
+    "feedbacks": [
+      {
+        "id": 1,
+        "quote": "Nền tảng học trực tuyến dễ sử dụng, phù hợp người mới.",
+        "name": "Roe Smith",
+        "role": "Designer"
+      }
+    ],
+    "courseAdminProfile": {
+      "name": "Admin",
+      "avatarInitials": "AD",
+      "shortBio": "Admin manages and publishes courses on EduPress.",
+      "extendedBio": "Admin helps learners build and sell online courses effectively."
+    }
+  },
+  "auth": {
+    "admin": {
+      "loginExample": {
+        "request": { "identifier": "admin@edupress.com", "password": "admin123" },
+        "response": {
+          "success": true,
+          "data": {
+            "id": 1,
+            "role": "admin",
+            "username": "admin",
+            "email": "admin@edupress.com",
+            "displayName": "Admin"
+          }
+        }
+      }
+    },
+    "student": {
+      "loginExample": {
+        "request": { "identifier": "learner01@edupress.com", "password": "student123" },
+        "response": {
+          "success": true,
+          "data": {
+            "id": 1,
+            "username": "learner01",
+            "email": "learner01@edupress.com",
+            "fullName": "Nguyen Van An",
+            "status": "approved"
+          }
+        }
+      },
+      "registerExample": {
+        "request": {
+          "email": "student.new@mail.com",
+          "username": "studentnew",
+          "password": "student123",
+          "fullName": "Student New"
+        },
+        "response": {
+          "success": true,
+          "message": "Đăng ký thành công, chờ admin duyệt.",
+          "data": { "id": 99, "status": "pending" }
+        }
+      }
+    }
+  },
+  "endpoints": [
+    { "method": "GET", "path": "/data", "description": "Lấy toàn bộ dataset (categories, courses, ...)" },
+    { "method": "GET", "path": "/courses", "description": "Danh sách khóa học" },
+    { "method": "GET", "path": "/courses/:id", "description": "Chi tiết khóa học (kèm curriculum)" },
+    { "method": "POST", "path": "/courses", "description": "Admin tạo khóa học" },
+    { "method": "PUT", "path": "/courses/:id", "description": "Admin cập nhật khóa học" },
+    { "method": "DELETE", "path": "/courses/:id", "description": "Admin xóa khóa học" },
+    { "method": "GET", "path": "/students", "description": "Admin — danh sách học viên" },
+    { "method": "POST", "path": "/auth/student/login", "description": "Học viên đăng nhập" },
+    { "method": "POST", "path": "/auth/student/register", "description": "Học viên đăng ký" },
+    { "method": "POST", "path": "/auth/admin/login", "description": "Admin đăng nhập" },
+    { "method": "GET", "path": "/enrollments?studentId=1", "description": "Khóa học đã đăng ký của học viên" },
+    { "method": "POST", "path": "/enrollments", "description": "Yêu cầu đăng ký khóa (pending)" },
+    { "method": "PATCH", "path": "/enrollments", "description": "Admin duyệt/từ chối đăng ký" }
+  ]
+}
