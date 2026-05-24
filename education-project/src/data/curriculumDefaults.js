@@ -1,0 +1,110 @@
+export const courseCurriculumIntro =
+  'LearnPress is a comprehensive WordPress LMS Plugin for WordPress. This is one of the best WordPress LMS Plugins which can be used to easily create & sell courses online.'
+
+export const courseCurriculumModules = [
+  {
+    id: 1,
+    title: 'Lessons With Video Content',
+    lessonCount: 5,
+    duration: '45 Mins',
+    lessons: [
+      {
+        id: 1,
+        title: 'Lessons with video content',
+        duration: '12:30',
+        hasPreview: true,
+        isLocked: false,
+        isActive: true,
+        videoUrl: 'https://www.youtube.com/embed/ScMzIvxBSi4',
+      },
+      {
+        id: 2,
+        title: 'Lessons with video content',
+        duration: '10:05',
+        hasPreview: true,
+        isLocked: false,
+        videoUrl: 'https://www.youtube.com/embed/ScMzIvxBSi4',
+      },
+      {
+        id: 3,
+        title: 'Lessons with video content',
+        duration: '08:15',
+        hasPreview: false,
+        isLocked: true,
+        videoUrl: 'https://www.youtube.com/embed/ScMzIvxBSi4',
+      },
+      {
+        id: 4,
+        title: 'Lessons with video content',
+        duration: '07:40',
+        hasPreview: false,
+        isLocked: true,
+        videoUrl: 'https://www.youtube.com/embed/ScMzIvxBSi4',
+      },
+      {
+        id: 5,
+        title: 'Lessons with video content',
+        duration: '06:50',
+        hasPreview: false,
+        isLocked: false,
+        videoUrl: 'https://www.youtube.com/embed/ScMzIvxBSi4',
+      },
+    ],
+  },
+  {
+    id: 2,
+    title: 'Basic Lessons',
+    lessonCount: 3,
+    duration: '30 Mins',
+    lessons: [
+      {
+        id: 1,
+        title: 'Introduction to the course',
+        duration: '09:20',
+        hasPreview: true,
+        isLocked: false,
+        videoUrl: 'https://www.youtube.com/embed/ScMzIvxBSi4',
+      },
+      {
+        id: 2,
+        title: 'Setting up your environment',
+        duration: '11:10',
+        hasPreview: false,
+        isLocked: true,
+        videoUrl: 'https://www.youtube.com/embed/ScMzIvxBSi4',
+      },
+      {
+        id: 3,
+        title: 'Your first lesson',
+        duration: '09:30',
+        hasPreview: false,
+        isLocked: true,
+        videoUrl: 'https://www.youtube.com/embed/ScMzIvxBSi4',
+      },
+    ],
+  },
+  {
+    id: 3,
+    title: 'Quiz And Assignments',
+    lessonCount: 2,
+    duration: '20 Mins',
+    lessons: [
+      {
+        id: 1,
+        title: 'Practice quiz',
+        duration: '10:00',
+        hasPreview: false,
+        isLocked: true,
+        videoUrl: 'https://www.youtube.com/embed/ScMzIvxBSi4',
+      },
+      {
+        id: 2,
+        title: 'Final assignment',
+        duration: '10:00',
+        hasPreview: false,
+        isLocked: true,
+        videoUrl: 'https://www.youtube.com/embed/ScMzIvxBSi4',
+      },
+    ],
+  },
+]
